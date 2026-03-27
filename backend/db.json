@@ -1,0 +1,77 @@
+{
+  "contacts": {
+    "mock-user-123": [
+      {
+        "id": "6ab1daa1-e731-4acc-ba56-ee793262baf4",
+        "name": "dad",
+        "phone": "+919392123700",
+        "relationship": "daddy",
+        "is_primary": true,
+        "added_at": "2026-03-27T19:06:45.691222"
+      }
+    ]
+  },
+  "alerts": {
+    "mock-user-123": [
+      {
+        "id": "80084004-91ce-4d02-aa6c-4cd78170d427",
+        "timestamp": "2026-03-27T17:47:43.376236",
+        "threat_score": 0.85,
+        "threat_level": "CRITICAL",
+        "keywords": [
+          "help"
+        ],
+        "latitude": 13.248598109779952,
+        "longitude": 79.11931445085575
+      },
+      {
+        "id": "522d3dd6-880e-43f7-9b0b-82e8f6069e9f",
+        "timestamp": "2026-03-27T17:47:44.700848",
+        "threat_score": 1.0,
+        "threat_level": "CRITICAL",
+        "latitude": 13.248598109779952,
+        "longitude": 79.11931445085575,
+        "contacts_notified": [
+          "mom"
+        ]
+      },
+      {
+        "id": "aa777373-56c4-49ff-b7e2-c34ce4633367",
+        "timestamp": "2026-03-27T18:17:56.064635",
+        "threat_score": 0.85,
+        "threat_level": "CRITICAL",
+        "keywords": [
+          "help",
+          "stop",
+          "please",
+          "leave me alone"
+        ],
+        "latitude": 28.6139,
+        "longitude": 77.209
+      },
+      {
+        "id": "268120e5-9444-488b-b0d1-88292ee568fe",
+        "timestamp": "2026-03-27T18:17:57.555991",
+        "threat_score": 1.0,
+        "threat_level": "CRITICAL",
+        "latitude": 28.6139,
+        "longitude": 77.209,
+        "contacts_notified": [
+          "mom"
+        ]
+      },
+      {
+        "id": "a1276b34-1449-4823-bd24-e39242f8dfcc",
+        "timestamp": "2026-03-27T19:07:06.320089",
+        "threat_score": 1.0,
+        "threat_level": "CRITICAL",
+        "latitude": 13.248498449553091,
+        "longitude": 79.11898289709393,
+        "contacts_notified": [
+          "dad"
+        ]
+      }
+    ]
+  },
+  "evidence": {}
+}

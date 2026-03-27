@@ -10,6 +10,7 @@ web-build/
 
 # Environment / Secret
 .env
+mobile/.env
 firebase-credentials.json
 *.log
 
